@@ -1,0 +1,156 @@
+{
+  "organization": {
+    "description": "Add to Settings → Advanced → Code Injection → Header (Global)",
+    "code": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Your Business Name",
+      "url": "https://yourdomain.com",
+      "logo": "https://yourdomain.com/images/logo.png",
+      "description": "Brief description of what your business does",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Main Street",
+        "addressLocality": "City",
+        "addressRegion": "State",
+        "postalCode": "12345",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-555-555-5555",
+        "contactType": "customer service",
+        "email": "hello@yourdomain.com"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/yourprofile/",
+        "https://twitter.com/yourhandle",
+        "https://www.facebook.com/yourpage"
+      ]
+    }
+  },
+  "website": {
+    "description": "Add to Settings → Advanced → Code Injection → Header (Global)",
+    "code": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Your Business Name",
+      "url": "https://yourdomain.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://yourdomain.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  },
+  "article": {
+    "description": "Add to Page Settings → Advanced → Page Header Code Injection (Per-Page). For blog posts, use global injection or a plugin.",
+    "code": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Your Article Title",
+      "description": "2-3 sentence summary",
+      "author": {
+        "@type": "Person",
+        "name": "Author Name",
+        "url": "https://yourdomain.com/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Your Business Name",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://yourdomain.com/images/logo.png",
+          "width": 200,
+          "height": 60
+        }
+      },
+      "datePublished": "2026-01-01",
+      "dateModified": "2026-01-01",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://yourdomain.com/images/featured.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://yourdomain.com/this-page/"
+      }
+    }
+  },
+  "faq": {
+    "description": "Add to Page Settings → Advanced → Page Header Code Injection (Per-Page). Only on pages with visible FAQ content.",
+    "code": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Question 1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Answer to question 1."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Question 2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Answer to question 2."
+          }
+        }
+      ]
+    }
+  },
+  "breadcrumb": {
+    "description": "Add to Page Settings → Advanced → Page Header Code Injection (Per-Page)",
+    "code": {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yourdomain.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Parent Page",
+          "item": "https://yourdomain.com/parent/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Current Page",
+          "item": "https://yourdomain.com/parent/current/"
+        }
+      ]
+    }
+  },
+  "service": {
+    "description": "Add to Page Settings → Advanced → Page Header Code Injection (Per-Page) on service pages",
+    "code": {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Service Name",
+      "description": "Detailed description of the service",
+      "provider": {
+        "@type": "Organization",
+        "name": "Your Business Name",
+        "url": "https://yourdomain.com"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Worldwide"
+      },
+      "url": "https://yourdomain.com/services/this-service/"
+    }
+  }
+}
